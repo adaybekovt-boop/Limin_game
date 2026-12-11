@@ -1,6 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "limen",
+  "account_id": "fb7a91d6aca68c54d19acf7994312dc8",
   "compatibility_date": "2026-11-01",
   // Static-only Worker: files are served straight from Cloudflare's edge cache,
   // no Worker script runs per request (free and fastest).
